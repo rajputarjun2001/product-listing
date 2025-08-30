@@ -142,9 +142,7 @@ const ProductListing = () => {
     }));
   };
 
-  const handleAddToCart = (product) => {
-    alert(`Added ${product.title} to cart!`);
-  };
+
 
   const renderStars = (rating) => {
     const stars = [];

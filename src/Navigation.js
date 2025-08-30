@@ -27,6 +27,12 @@ const Navigation = () => {
           >
             Admin Panel
           </Link>
+          <Link 
+            to="/contact" 
+            className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}
+          >
+            Contact Us
+          </Link>
         </div>
       </div>
     </nav>

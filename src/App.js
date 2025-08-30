@@ -4,6 +4,7 @@ import './App.css';
 import Navigation from './Navigation';
 import ProductListing from './ProductListing';
 import AdminPanel from './AdminPanel';
+import ContactUs from './ContactUs';
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
         <Routes>
           <Route path="/" element={<ProductListing />} />
           <Route path="/admin" element={<AdminPanel />} />
+          <Route path="/contact" element={<ContactUs />} />
         </Routes>
       </div>
     </Router>
